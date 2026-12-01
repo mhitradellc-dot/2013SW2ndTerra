@@ -545,7 +545,26 @@
    "movIds": [],
    "createdAt": "2026-12-01T11:48:18.767Z",
    "creadoPor": "Nacho"
+  },
+  {
+   "id": "inv-mx4mx47s-52u5m",
+   "fecha": "2026-11-05",
+   "numero": "",
+   "proveedor": "JS CORAL CONSTRUCTION",
+   "clasificacion": "Gestoria-Habilitacion-inspecciones-planos",
+   "concepto": "BLD - Floodplain Review",
+   "monto": 55,
+   "vencimiento": "2026-12-01",
+   "tipo": "Invoice",
+   "archivo": {
+    "path": "invoices/inv-mx4mx47s-52u5m-mx4mx485.pdf",
+    "nombre": "CC_Invoice_05-11-2026_08-14-02.pdf",
+    "tipo": "application/pdf"
+   },
+   "movIds": [],
+   "createdAt": "2026-12-01T11:49:52.327Z",
+   "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-01T11:48:18.767Z"
+ "actualizado": "2026-12-01T11:49:52.327Z"
 }
