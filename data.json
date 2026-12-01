@@ -526,7 +526,26 @@
    ],
    "createdAt": "2026-11-25T15:40:51.237Z",
    "creadoPor": "Nacho"
+  },
+  {
+   "id": "inv-mx4mv46a-p6491",
+   "fecha": "2026-11-02",
+   "numero": "",
+   "proveedor": "JS CORAL CONSTRUCTION",
+   "clasificacion": "Gestoria-Habilitacion-inspecciones-planos",
+   "concepto": "Unlicensed Contractor Enforcement Surcharge",
+   "monto": 309.74,
+   "vencimiento": "2026-12-01",
+   "tipo": "Invoice",
+   "archivo": {
+    "path": "invoices/inv-mx4mv46a-p6491-mx4mv46x.pdf",
+    "nombre": "CC_Invoice_02-11-2026_12-34-03.pdf",
+    "tipo": "application/pdf"
+   },
+   "movIds": [],
+   "createdAt": "2026-12-01T11:48:18.767Z",
+   "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-11-25T17:29:38.796Z"
+ "actualizado": "2026-12-01T11:48:18.767Z"
 }
