@@ -399,6 +399,20 @@
    "medioPago": "transferencia",
    "chequeRef": "",
    "createdAt": "2026-11-25T17:27:41.378Z"
+  },
+  {
+   "id": "m-mx4ncgbb-b34yo",
+   "fecha": "2026-12-01",
+   "cuenta": "Mercury",
+   "proveedor": "JS CORAL CONSTRUCTION",
+   "clasificacion": "Gestoria-Habilitacion-inspecciones-planos",
+   "concepto": "Pago invoice — BLD - Floodplain Review",
+   "aporte": "",
+   "debe": 0,
+   "haber": 55,
+   "medioPago": "TRF",
+   "chequeRef": "",
+   "createdAt": "2026-12-01T12:01:45.896Z"
   }
  ],
  "fotos": [
@@ -561,10 +575,12 @@
     "nombre": "CC_Invoice_05-11-2026_08-14-02.pdf",
     "tipo": "application/pdf"
    },
-   "movIds": [],
+   "movIds": [
+    "m-mx4ncgbb-b34yo"
+   ],
    "createdAt": "2026-12-01T11:49:52.327Z",
    "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-01T11:49:52.327Z"
+ "actualizado": "2026-12-01T12:01:45.896Z"
 }
