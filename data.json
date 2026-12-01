@@ -413,6 +413,20 @@
    "medioPago": "TRF",
    "chequeRef": "",
    "createdAt": "2026-12-01T12:01:45.896Z"
+  },
+  {
+   "id": "m-mx4ncz8q-tbrrd",
+   "fecha": "2026-12-01",
+   "cuenta": "Mercury",
+   "proveedor": "JS CORAL CONSTRUCTION",
+   "clasificacion": "Gestoria-Habilitacion-inspecciones-planos",
+   "concepto": "Pago invoice — Unlicensed Contractor Enforcement Surcharge",
+   "aporte": "",
+   "debe": 0,
+   "haber": 309.74,
+   "medioPago": "trf",
+   "chequeRef": "",
+   "createdAt": "2026-12-01T12:02:10.444Z"
   }
  ],
  "fotos": [
@@ -556,7 +570,9 @@
     "nombre": "CC_Invoice_02-11-2026_12-34-03.pdf",
     "tipo": "application/pdf"
    },
-   "movIds": [],
+   "movIds": [
+    "m-mx4ncz8q-tbrrd"
+   ],
    "createdAt": "2026-12-01T11:48:18.767Z",
    "creadoPor": "Nacho"
   },
@@ -582,5 +598,5 @@
    "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-01T12:01:45.896Z"
+ "actualizado": "2026-12-01T12:02:10.444Z"
 }
