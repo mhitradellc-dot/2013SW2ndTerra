@@ -615,7 +615,26 @@
    "movIds": [],
    "createdAt": "2026-12-08T14:17:08.463Z",
    "creadoPor": "Nacho"
+  },
+  {
+   "id": "inv-mxev4h6i-6q8es",
+   "fecha": "2026-12-02",
+   "numero": "22871",
+   "proveedor": "Williamson and Sons Marine Const",
+   "clasificacion": "Sea Wall",
+   "concepto": "contrato final",
+   "monto": 14700,
+   "vencimiento": "2026-12-08",
+   "tipo": "Invoice",
+   "archivo": {
+    "path": "invoices/inv-mxev4h6i-6q8es-mxev4h6y.pdf",
+    "nombre": "Sea wall-magbil invoice.pdf",
+    "tipo": "application/pdf"
+   },
+   "movIds": [],
+   "createdAt": "2026-12-08T15:37:13.356Z",
+   "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-08T14:17:08.464Z"
+ "actualizado": "2026-12-08T15:37:13.356Z"
 }
