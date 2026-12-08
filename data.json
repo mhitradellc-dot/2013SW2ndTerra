@@ -596,7 +596,26 @@
    ],
    "createdAt": "2026-12-01T11:49:52.327Z",
    "creadoPor": "Nacho"
+  },
+  {
+   "id": "inv-mxes9fgk-6h9he",
+   "fecha": "2026-12-04",
+   "numero": "",
+   "proveedor": "JS CORAL CONSTRUCTION",
+   "clasificacion": "Gestoria-Habilitacion-inspecciones-planos",
+   "concepto": "SW - Drive Permit Fee",
+   "monto": 10962.79,
+   "vencimiento": "2026-12-08",
+   "tipo": "Invoice",
+   "archivo": {
+    "path": "invoices/inv-mxes9fgk-6h9he-mxes9fhs.pdf",
+    "nombre": "City permitions Cape Coral.pdf",
+    "tipo": "application/pdf"
+   },
+   "movIds": [],
+   "createdAt": "2026-12-08T14:17:08.463Z",
+   "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-01T12:02:10.444Z"
+ "actualizado": "2026-12-08T14:17:08.464Z"
 }
