@@ -427,6 +427,20 @@
    "medioPago": "trf",
    "chequeRef": "",
    "createdAt": "2026-12-01T12:02:10.444Z"
+  },
+  {
+   "id": "m-mxhibnbj-cv5pe",
+   "fecha": "2026-12-10",
+   "cuenta": "Mercury",
+   "proveedor": "WILL 'S SERVICE GROUP LLC",
+   "clasificacion": "Survey",
+   "concepto": "Pago invoice N° W202606076 — No survey plan, elevation certificate, final report or other deliverable shall b",
+   "aporte": "",
+   "debe": 0,
+   "haber": 400,
+   "medioPago": "Tarjeta credito",
+   "chequeRef": "",
+   "createdAt": "2026-12-10T12:02:11.026Z"
   }
  ],
  "fotos": [
@@ -651,10 +665,12 @@
     "nombre": "WILL'S SERVICE GROUP LLC Invoice - W202606076 HUB.pdf",
     "tipo": "application/pdf"
    },
-   "movIds": [],
+   "movIds": [
+    "m-mxhibnbj-cv5pe"
+   ],
    "createdAt": "2026-12-10T11:44:34.921Z",
    "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-10T11:44:34.921Z"
+ "actualizado": "2026-12-10T12:02:11.026Z"
 }
