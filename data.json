@@ -634,7 +634,27 @@
    "movIds": [],
    "createdAt": "2026-12-08T15:37:13.356Z",
    "creadoPor": "Nacho"
+  },
+  {
+   "id": "inv-mxhhozs1-61725",
+   "fecha": "2026-12-08",
+   "numero": "W202606076",
+   "proveedor": "WILL 'S SERVICE GROUP LLC",
+   "clasificacion": "Survey",
+   "concepto": "No survey plan, elevation certificate, final report or other deliverable shall b",
+   "monto": 400,
+   "vencimiento": "2026-12-08",
+   "tipo": "Invoice",
+   "dominio": "willsservicegroup.com",
+   "archivo": {
+    "path": "invoices/inv-mxhhozs1-61725-mxhhozsl.pdf",
+    "nombre": "WILL'S SERVICE GROUP LLC Invoice - W202606076 HUB.pdf",
+    "tipo": "application/pdf"
+   },
+   "movIds": [],
+   "createdAt": "2026-12-10T11:44:34.921Z",
+   "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-08T15:37:13.356Z"
+ "actualizado": "2026-12-10T11:44:34.921Z"
 }
