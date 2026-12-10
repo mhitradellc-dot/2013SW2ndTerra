@@ -441,6 +441,20 @@
    "medioPago": "Tarjeta credito",
    "chequeRef": "",
    "createdAt": "2026-12-10T12:02:11.026Z"
+  },
+  {
+   "id": "m-mxhsps9f-vhjgd",
+   "fecha": "2026-12-10",
+   "cuenta": "Mercury",
+   "proveedor": "JS CORAL CONSTRUCTION",
+   "clasificacion": "Gestoria-Habilitacion-inspecciones-planos",
+   "concepto": "Pago invoice — SW - Drive Permit Fee",
+   "aporte": "",
+   "debe": 0,
+   "haber": 10962.79,
+   "medioPago": "ACH",
+   "chequeRef": "",
+   "createdAt": "2026-12-10T16:53:06.597Z"
   }
  ],
  "fotos": [
@@ -626,7 +640,9 @@
     "nombre": "City permitions Cape Coral.pdf",
     "tipo": "application/pdf"
    },
-   "movIds": [],
+   "movIds": [
+    "m-mxhsps9f-vhjgd"
+   ],
    "createdAt": "2026-12-08T14:17:08.463Z",
    "creadoPor": "Nacho"
   },
@@ -672,5 +688,5 @@
    "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-10T12:14:01.846Z"
+ "actualizado": "2026-12-10T16:53:06.597Z"
 }
