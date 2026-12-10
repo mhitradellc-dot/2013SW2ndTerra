@@ -433,7 +433,7 @@
    "fecha": "2026-12-10",
    "cuenta": "Mercury",
    "proveedor": "WILL 'S SERVICE GROUP LLC",
-   "clasificacion": "Survey",
+   "clasificacion": "Gestoria-Habilitacion-inspecciones-planos",
    "concepto": "Pago invoice N° W202606076 — No survey plan, elevation certificate, final report or other deliverable shall b",
    "aporte": "",
    "debe": 0,
@@ -672,5 +672,5 @@
    "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-10T12:02:11.026Z"
+ "actualizado": "2026-12-10T12:14:01.846Z"
 }
