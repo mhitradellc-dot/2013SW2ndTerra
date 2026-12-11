@@ -469,6 +469,20 @@
    "medioPago": "",
    "chequeRef": "ACH",
    "createdAt": "2026-12-11T13:18:08.333Z"
+  },
+  {
+   "id": "m-mxj0swm5-94137",
+   "fecha": "2026-12-11",
+   "cuenta": "Mercury",
+   "proveedor": "Williamson and Sons Marine Const",
+   "clasificacion": "Sea Wall",
+   "concepto": "Pago invoice N° 22871 — contrato final",
+   "aporte": "",
+   "debe": 0,
+   "haber": 14700,
+   "medioPago": "Wire",
+   "chequeRef": "saldo final",
+   "createdAt": "2026-12-11T13:27:15.236Z"
   }
  ],
  "fotos": [
@@ -675,7 +689,9 @@
     "nombre": "Sea wall-magbil invoice.pdf",
     "tipo": "application/pdf"
    },
-   "movIds": [],
+   "movIds": [
+    "m-mxj0swm5-94137"
+   ],
    "createdAt": "2026-12-08T15:37:13.356Z",
    "creadoPor": "Nacho"
   },
@@ -723,5 +739,5 @@
    "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-11T13:18:08.333Z"
+ "actualizado": "2026-12-11T13:27:15.236Z"
 }
