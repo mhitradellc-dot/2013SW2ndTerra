@@ -455,6 +455,20 @@
    "medioPago": "ACH",
    "chequeRef": "",
    "createdAt": "2026-12-10T16:53:06.597Z"
+  },
+  {
+   "id": "m-mxj0h6xh-6lnfz",
+   "fecha": "2026-12-11",
+   "cuenta": "Mercury",
+   "proveedor": "Gilardi construction",
+   "clasificacion": "Movimientos de suelo-tierra-compactacion",
+   "concepto": "Pago invoice — Contrato platea, mamposteria, y muros",
+   "aporte": "",
+   "debe": 0,
+   "haber": 15000,
+   "medioPago": "",
+   "chequeRef": "ACH",
+   "createdAt": "2026-12-11T13:18:08.333Z"
   }
  ],
  "fotos": [
@@ -702,10 +716,12 @@
     "nombre": "WhatsApp Image 2026-12-10 at 19.29.39.jpeg",
     "tipo": "image/jpeg"
    },
-   "movIds": [],
+   "movIds": [
+    "m-mxj0h6xh-6lnfz"
+   ],
    "createdAt": "2026-12-11T13:17:38.841Z",
    "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-11T13:17:38.841Z"
+ "actualizado": "2026-12-11T13:18:08.333Z"
 }
