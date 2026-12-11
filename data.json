@@ -686,7 +686,26 @@
    ],
    "createdAt": "2026-12-10T11:44:34.921Z",
    "creadoPor": "Nacho"
+  },
+  {
+   "id": "inv-mxj0givm-bbk3u",
+   "fecha": "2026-12-10",
+   "numero": "",
+   "proveedor": "Gilardi construction",
+   "clasificacion": "Movimientos de suelo-tierra-compactacion",
+   "concepto": "Contrato platea, mamposteria, y muros",
+   "monto": 44857,
+   "vencimiento": "2026-12-31",
+   "tipo": "Invoice",
+   "archivo": {
+    "path": "invoices/inv-mxj0givm-bbk3u-mxj0gixg.jpg",
+    "nombre": "WhatsApp Image 2026-12-10 at 19.29.39.jpeg",
+    "tipo": "image/jpeg"
+   },
+   "movIds": [],
+   "createdAt": "2026-12-11T13:17:38.841Z",
+   "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-10T16:53:06.597Z"
+ "actualizado": "2026-12-11T13:17:38.841Z"
 }
