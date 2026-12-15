@@ -483,6 +483,20 @@
    "medioPago": "Wire",
    "chequeRef": "saldo final",
    "createdAt": "2026-12-11T13:27:15.236Z"
+  },
+  {
+   "id": "m-mxop6p30-yngrj",
+   "fecha": "2026-12-14",
+   "cuenta": "Mercury",
+   "proveedor": "JS CORAL CONSTRUCTION",
+   "clasificacion": "Contratista",
+   "concepto": "Pago invoice — Contrato construccion",
+   "aporte": "",
+   "debe": 0,
+   "haber": 5000,
+   "medioPago": "ACH",
+   "chequeRef": "",
+   "createdAt": "2026-12-15T12:48:40.474Z"
   }
  ],
  "fotos": [
@@ -606,7 +620,8 @@
    },
    "movIds": [
     "m-mwwebn09-jf6xn",
-    "m-mwwech86-cwl7u"
+    "m-mwwech86-cwl7u",
+    "m-mxop6p30-yngrj"
    ],
    "createdAt": "2026-11-25T15:40:51.237Z",
    "creadoPor": "Nacho"
@@ -739,5 +754,5 @@
    "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-11T13:27:15.236Z"
+ "actualizado": "2026-12-15T12:48:40.474Z"
 }
