@@ -497,6 +497,20 @@
    "medioPago": "ACH",
    "chequeRef": "",
    "createdAt": "2026-12-15T12:48:40.474Z"
+  },
+  {
+   "fecha": "2026-12-14",
+   "cuenta": "Mercury",
+   "proveedor": "js coral construction",
+   "clasificacion": "Gestoria-Habilitacion-inspecciones-planos",
+   "concepto": "pago planos",
+   "aporte": "",
+   "debe": 37,
+   "haber": 0,
+   "medioPago": "ACH",
+   "chequeRef": "",
+   "id": "m-mxophhzq-aggms",
+   "createdAt": "2026-12-15T12:57:02.294Z"
   }
  ],
  "fotos": [
@@ -754,5 +768,5 @@
    "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-15T12:48:40.474Z"
+ "actualizado": "2026-12-15T12:57:04.231Z"
 }
