@@ -511,6 +511,20 @@
    "chequeRef": "",
    "id": "m-mxophhzq-aggms",
    "createdAt": "2026-12-15T12:57:02.294Z"
+  },
+  {
+   "id": "m-mxq3pkln-93iox",
+   "fecha": "2026-12-16",
+   "cuenta": "Mercury",
+   "proveedor": "Best Brother Services",
+   "clasificacion": "Servicios",
+   "concepto": "Pago invoice — under ground & sewer",
+   "aporte": "",
+   "debe": 0,
+   "haber": 3600,
+   "medioPago": "ACH",
+   "chequeRef": "",
+   "createdAt": "2026-12-16T12:23:01.596Z"
   }
  ],
  "fotos": [
@@ -782,10 +796,12 @@
     "nombre": "Best brother services.jpeg",
     "tipo": "image/jpeg"
    },
-   "movIds": [],
+   "movIds": [
+    "m-mxq3pkln-93iox"
+   ],
    "createdAt": "2026-12-16T12:13:13.190Z",
    "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-16T12:13:13.190Z"
+ "actualizado": "2026-12-16T12:23:01.596Z"
 }
