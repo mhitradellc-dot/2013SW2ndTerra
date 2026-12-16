@@ -766,7 +766,26 @@
    ],
    "createdAt": "2026-12-11T13:17:38.841Z",
    "creadoPor": "Nacho"
+  },
+  {
+   "id": "inv-mxq3cxbc-w6s4n",
+   "fecha": "2026-12-14",
+   "numero": "",
+   "proveedor": "Best Brother Services",
+   "clasificacion": "Servicios",
+   "concepto": "under ground & sewer",
+   "monto": 3600,
+   "vencimiento": "2026-12-16",
+   "tipo": "Invoice",
+   "archivo": {
+    "path": "invoices/inv-mxq3cxbc-w6s4n-mxq3cxf4.jpg",
+    "nombre": "Best brother services.jpeg",
+    "tipo": "image/jpeg"
+   },
+   "movIds": [],
+   "createdAt": "2026-12-16T12:13:13.190Z",
+   "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-15T12:57:04.231Z"
+ "actualizado": "2026-12-16T12:13:13.190Z"
 }
