@@ -525,6 +525,36 @@
    "medioPago": "ACH",
    "chequeRef": "",
    "createdAt": "2026-12-16T12:23:01.596Z"
+  },
+  {
+   "id": "m-mxq4j5v8-mlg8x",
+   "fecha": "2026-12-16",
+   "cuenta": "Facebank",
+   "proveedor": "",
+   "clasificacion": "Transferencia entre cuentas",
+   "concepto": "TRANSF entre cuentas — Transferencia a Mercury",
+   "aporte": "",
+   "debe": 0,
+   "haber": 150000,
+   "medioPago": "",
+   "chequeRef": "",
+   "transferId": "tr-1797425158369-r3m9u",
+   "createdAt": "2026-12-16T12:45:58.369Z"
+  },
+  {
+   "id": "m-mxq4j5v8-3dcjo",
+   "fecha": "2026-12-16",
+   "cuenta": "Mercury",
+   "proveedor": "",
+   "clasificacion": "Transferencia entre cuentas",
+   "concepto": "TRANSF entre cuentas — Transferencia desde Facebank",
+   "aporte": "",
+   "debe": 150000,
+   "haber": 0,
+   "medioPago": "",
+   "chequeRef": "",
+   "transferId": "tr-1797425158369-r3m9u",
+   "createdAt": "2026-12-16T12:45:58.369Z"
   }
  ],
  "fotos": [
@@ -803,5 +833,5 @@
    "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-16T12:23:01.596Z"
+ "actualizado": "2026-12-16T12:46:00.308Z"
 }
