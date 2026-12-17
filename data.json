@@ -569,6 +569,20 @@
    "medioPago": "Tarjeta credito",
    "chequeRef": "",
    "createdAt": "2026-12-17T12:49:11.503Z"
+  },
+  {
+   "id": "m-mxrkgha2-zd100",
+   "fecha": "2026-12-17",
+   "cuenta": "Mercury",
+   "proveedor": "Atlantic Engineering LLC",
+   "clasificacion": "Gestoria-Habilitacion-inspecciones-planos",
+   "concepto": "Pago invoice N° BRC26-002164 — PRIVATE PROVIDER BUILDING INSPECTIONS FOR SINGLE",
+   "aporte": "",
+   "debe": 0,
+   "haber": 1750,
+   "medioPago": "Credit Card",
+   "chequeRef": "",
+   "createdAt": "2026-12-17T12:59:36.887Z"
   }
  ],
  "fotos": [
@@ -882,10 +896,12 @@
     "nombre": "Inv_INSP02164_from_eAtlantic_Engineering_LLC_7996.pdf",
     "tipo": "application/pdf"
    },
-   "movIds": [],
+   "movIds": [
+    "m-mxrkgha2-zd100"
+   ],
    "createdAt": "2026-12-17T11:02:35.954Z",
    "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-17T12:49:11.503Z"
+ "actualizado": "2026-12-17T12:59:36.887Z"
 }
