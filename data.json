@@ -555,6 +555,20 @@
    "chequeRef": "",
    "transferId": "tr-1797425158369-r3m9u",
    "createdAt": "2026-12-16T12:45:58.369Z"
+  },
+  {
+   "id": "m-mxrk32j6-cha4s",
+   "fecha": "2026-12-17",
+   "cuenta": "Mercury",
+   "proveedor": "GulfCoast Engineering LLC",
+   "clasificacion": "Movimientos de suelo-tierra-compactacion",
+   "concepto": "Pago invoice N° BRC26-002164 — COMPACTION TEST PREFILL PER 12\" OF DIRT 1",
+   "aporte": "",
+   "debe": 0,
+   "haber": 130,
+   "medioPago": "Tarjeta credito",
+   "chequeRef": "",
+   "createdAt": "2026-12-17T12:49:11.503Z"
   }
  ],
  "fotos": [
@@ -847,7 +861,9 @@
     "nombre": "Inv_CTP2013_from_GulfCoast_Engineering_LLC_24832.pdf",
     "tipo": "application/pdf"
    },
-   "movIds": [],
+   "movIds": [
+    "m-mxrk32j6-cha4s"
+   ],
    "createdAt": "2026-12-17T11:00:02.575Z",
    "creadoPor": "Nacho"
   },
@@ -871,5 +887,5 @@
    "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-17T11:18:42.939Z"
+ "actualizado": "2026-12-17T12:49:11.503Z"
 }
