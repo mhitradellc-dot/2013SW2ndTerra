@@ -850,7 +850,26 @@
    "movIds": [],
    "createdAt": "2026-12-17T11:00:02.575Z",
    "creadoPor": "Nacho"
+  },
+  {
+   "id": "inv-mxrg9yth-svxas",
+   "fecha": "2026-12-14",
+   "numero": "BRC26-002164",
+   "proveedor": "Atlantic Engineering LLC",
+   "clasificacion": "Gestoria-Habilitacion-inspecciones-planos",
+   "concepto": "PRIVATE PROVIDER BUILDING INSPECTIONS FOR SINGLE",
+   "monto": 1750,
+   "vencimiento": "2026-12-14",
+   "tipo": "Invoice",
+   "archivo": {
+    "path": "invoices/inv-mxrg9yth-svxas-mxrg9ytn.pdf",
+    "nombre": "Inv_INSP02164_from_eAtlantic_Engineering_LLC_7996.pdf",
+    "tipo": "application/pdf"
+   },
+   "movIds": [],
+   "createdAt": "2026-12-17T11:02:35.954Z",
+   "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-17T11:00:02.575Z"
+ "actualizado": "2026-12-17T11:02:35.954Z"
 }
