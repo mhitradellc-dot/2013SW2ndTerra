@@ -583,6 +583,20 @@
    "medioPago": "Credit Card",
    "chequeRef": "",
    "createdAt": "2026-12-17T12:59:36.887Z"
+  },
+  {
+   "id": "m-mxtdvq2x-83d3g",
+   "fecha": "2026-12-18",
+   "cuenta": "Mercury",
+   "proveedor": "Xtreme Impact Windows & Doors",
+   "clasificacion": "Ventanas",
+   "concepto": "Pago invoice N° 824146 — Sliding Glass Door Hardwarec",
+   "aporte": "",
+   "debe": 0,
+   "haber": 6658,
+   "medioPago": "Wire",
+   "chequeRef": "saldo final",
+   "createdAt": "2026-12-18T19:31:04.648Z"
   }
  ],
  "fotos": [
@@ -641,7 +655,8 @@
     "tipo": "application/pdf"
    },
    "movIds": [
-    "p4nvbc5kr2bcc0zmzv3l"
+    "p4nvbc5kr2bcc0zmzv3l",
+    "m-mxtdvq2x-83d3g"
    ],
    "createdAt": "2026-10-14T21:08:41.990Z",
    "creadoPor": "Nacho"
@@ -903,5 +918,5 @@
    "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-17T12:59:36.887Z"
+ "actualizado": "2026-12-18T19:31:04.648Z"
 }
