@@ -597,6 +597,20 @@
    "medioPago": "Wire",
    "chequeRef": "saldo final",
    "createdAt": "2026-12-18T19:31:04.648Z"
+  },
+  {
+   "id": "m-my1fsx3l-8n6cl",
+   "fecha": "2026-12-24",
+   "cuenta": "Mercury",
+   "proveedor": "Central Florida Truss",
+   "clasificacion": "Trozas",
+   "concepto": "Pago invoice N° JDS3185 — ROOF TRUSSES PER LAYOUT # JDS3185",
+   "aporte": "",
+   "debe": 0,
+   "haber": 8754,
+   "medioPago": "Giro a Yosvani",
+   "chequeRef": "",
+   "createdAt": "2026-12-24T10:47:01.160Z"
   }
  ],
  "fotos": [
@@ -633,7 +647,8 @@
     "tipo": "application/pdf"
    },
    "movIds": [
-    "m-mvb1v5f5-wopws"
+    "m-mvb1v5f5-wopws",
+    "m-my1fsx3l-8n6cl"
    ],
    "createdAt": "2026-10-14T21:07:02.282Z",
    "creadoPor": "Nacho"
@@ -918,5 +933,5 @@
    "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-18T19:31:04.648Z"
+ "actualizado": "2026-12-24T10:47:01.160Z"
 }
