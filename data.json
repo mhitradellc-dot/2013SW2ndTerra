@@ -931,7 +931,26 @@
    ],
    "createdAt": "2026-12-17T11:02:35.954Z",
    "creadoPor": "Nacho"
+  },
+  {
+   "id": "inv-mya3pu3z-oom22",
+   "fecha": "2026-12-29",
+   "numero": "",
+   "proveedor": "LABEL TERMITE",
+   "clasificacion": "Servicios",
+   "concepto": "Fumigacion",
+   "monto": 289.4,
+   "vencimiento": "2026-12-29",
+   "tipo": "Invoice",
+   "archivo": {
+    "path": "invoices/inv-mya3pu3z-oom22-mya3pu5j.jpg",
+    "nombre": "IMG_2215.jpg",
+    "tipo": "image/jpeg"
+   },
+   "movIds": [],
+   "createdAt": "2026-12-30T12:18:38.767Z",
+   "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-24T10:47:01.160Z"
+ "actualizado": "2026-12-30T12:18:38.767Z"
 }
