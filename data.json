@@ -611,6 +611,20 @@
    "medioPago": "Giro a Yosvani",
    "chequeRef": "",
    "createdAt": "2026-12-24T10:47:01.160Z"
+  },
+  {
+   "id": "m-mya47fph-c5pxy",
+   "fecha": "2026-12-30",
+   "cuenta": "Mercury",
+   "proveedor": "LABEL TERMITE",
+   "clasificacion": "Servicios",
+   "concepto": "Pago invoice — Fumigacion",
+   "aporte": "",
+   "debe": 0,
+   "haber": 289.4,
+   "medioPago": "Tarjeta credito",
+   "chequeRef": "",
+   "createdAt": "2026-12-30T12:32:18.756Z"
   }
  ],
  "fotos": [
@@ -947,10 +961,12 @@
     "nombre": "IMG_2215.jpg",
     "tipo": "image/jpeg"
    },
-   "movIds": [],
+   "movIds": [
+    "m-mya47fph-c5pxy"
+   ],
    "createdAt": "2026-12-30T12:18:38.767Z",
    "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-30T12:18:38.767Z"
+ "actualizado": "2026-12-30T12:32:18.756Z"
 }
