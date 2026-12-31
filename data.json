@@ -966,7 +966,26 @@
    ],
    "createdAt": "2026-12-30T12:18:38.767Z",
    "creadoPor": "Nacho"
+  },
+  {
+   "id": "inv-mybhtgca-dvv93",
+   "fecha": "2026-12-28",
+   "numero": "25",
+   "proveedor": "Alessandro G&H construction",
+   "clasificacion": "Movimientos de suelo-tierra-compactacion",
+   "concepto": "fences, y tierra",
+   "monto": 2340,
+   "vencimiento": "2026-12-31",
+   "tipo": "Invoice",
+   "archivo": {
+    "path": "invoices/inv-mybhtgca-dvv93-mybhtgef.jpg",
+    "nombre": "Alessando G & H construction.jpeg",
+    "tipo": "image/jpeg"
+   },
+   "movIds": [],
+   "createdAt": "2026-12-31T11:41:08.529Z",
+   "creadoPor": "Nacho"
   }
  ],
- "actualizado": "2026-12-30T12:32:18.756Z"
+ "actualizado": "2026-12-31T11:41:08.529Z"
 }
